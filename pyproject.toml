@@ -33,7 +33,9 @@ classifiers = [
 # TODO: add keywords
 keywords = []
 # TODO: add dependencies
-dependencies = []
+dependencies = [
+    "pip",
+]
 
 [project.urls]
 Homepage = "https://github.com/Oscar-Yik/pyospackage_oscar"

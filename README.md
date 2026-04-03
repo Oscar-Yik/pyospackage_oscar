@@ -2,13 +2,11 @@
 
 |        |        |
 |--------|--------|
-| Package | [![Latest PyPI Version](https://img.shields.io/pypi/v/pyospackage_oscar.svg)](https://pypi.org/project/pyospackage_oscar/) [![Supported Python Versions](https://img.shields.io/pypi/pyversions/pyospackage_oscar.svg)](https://pypi.org/project/pyospackage_oscar/)  |
+| Package | [![Latest TestPyPI Version](https://img.shields.io/pypi/v/pyospackage_oscar?label=testpypi&pypi_base=https%3A%2F%2Ftest.pypi.org)](https://test.pypi.org/project/pyospackage_oscar/) [![Supported Python Versions](https://img.shields.io/pypi/pyversions/pyospackage_oscar?label=python&pypi_base=https%3A%2F%2Ftest.pypi.org)](https://test.pypi.org/project/pyospackage_oscar/)  |
 | Meta   | [![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-v2.0%20adopted-ff69b4.svg)](CODE_OF_CONDUCT.md) |
+***Badge might not be updated but the links work***
 
-*TODO: the above badges that indicate python version and package version will only work if your package is on PyPI.
-If you don't plan to publish to PyPI, you can remove them.*
-
-pyospackage_oscar is a project that (describe what it does here).
+pyospackage_oscar is a project that adds numbers.
 
 ## Get started
 
@@ -18,13 +16,11 @@ You can install this package into your preferred Python environment using pip:
 $ pip install pyospackage_oscar
 ```
 
-TODO: Add a brief example of how to use the package to this section
-
 To use pyospackage_oscar in your code:
 
 ```python
 >>> import pyospackage_oscar
->>> pyospackage_oscar.hello_world()
+>>> pyospackage_oscar.add_numbers(1, 2)
 ```
 
 ## Copyright
